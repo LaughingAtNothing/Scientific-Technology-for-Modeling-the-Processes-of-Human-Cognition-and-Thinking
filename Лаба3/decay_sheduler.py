@@ -9,6 +9,7 @@ import math
 # Makes NN learn at faster rate from a start
 # and then slowly loose its speed.
 # Added it as compromise between accuracy and speed
+# Pretty cool - althouth i cant say if it actually impoved anything
 def cosine_decay(epoch, lr):
     initial_lr = 0.001
     min_lr = 0.00001
